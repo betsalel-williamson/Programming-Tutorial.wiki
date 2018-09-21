@@ -1,1 +1,69 @@
-Welcome to the C-Programming-Tutorial wiki!
+Welcome to the C Programming Tutorial wiki!
+
+# Introduction
+This course focuses on the fundamentals of programming through progressively more complicated tutorials. After completing this course, you should have the knowledge to start programming robust programs in C and run these simple programs on embedded devices such as the Arduino.
+
+The tutorials which are already or to be included in this guide are as follows:
+1. [["Hello World!" - Introduction to Programming|T1-00]]
+1. [[Crack The Code - Crash Course in C|T2-00]]
+<!-- 1. Debugging - Introduction to using advanced tools to solve bugs
+1. Version Control Systems - How to save code professionally
+1. Compiling Open Source Projects - How to use open source software libraries
+1. Real-time Operating Systems, and Small Computers - How to program for Arduino, Raspberry Pi, and other embedded systems -->
+
+## Thank You's
+
+Thank you Bill McGahey and Jim Lyle for your support and guidance during the creation of this tutorial and for running SERC to help the folks walking through their door! From soldering to working with institutions and different personalities their guidance has been invaluable.
+
+Thank you to the student section of IEEE for helping me find students to run through this material before general release. 
+
+Lastly, I would like to thank my father Tsuri and my dear friend Jordan H. for teaching me that:
+1. Code isn't always about the 1's and 0's, 
+1. Keeping things simple is harder than it looks, and 
+1. If you only use a hammer everything looks like a nail
+
+## Licenses and Using Other People's Code
+
+Before we get started, we need to touch on a very human aspect of code. In a robot world, we wouldn't need to worry about where you get your 1's and 0's from. 
+
+We don't live in that world.
+
+When every you start using other people's code you need to be very careful to follow the license or instructions that other people post in their code. If you're not sure and you see a code without any information in the project or in the header of the file __DONT USE THAT PIECE OF CODE__. Regardless of where you fall on the line of personal conscience it is your professional responsibility to respect the wishes of your fellow coders.
+
+Places where you need to look at the license information before copying:
+1. Everywhere.
+
+If there is no copyright then you must ask for permission before using the code. Email the author and tell them what you intend to do with it. They may be nice and give you free access to use the code for any non-commercial (i.e. you won't make money off of it).
+
+Common places which are acceptable to copy from:
+1. Stack Exchange or other code forums where people are providing help with expressed intent to help people understand how the basic mechanics of the code works.
+1. Example websites like W3Schools.
+1. When the author says clearly that this code is Open Source and you have in writing something to the effect that they are ok with you using for any purpose.
+1. Places where copyright exemption clauses are in effect (like a classroom for instruction purposes only).
+
+Places where is it not acceptable to copy from:
+1. Using code that was given for instruction purposes only and making a profit off of it (commercial purporses).
+1. When you are told to have your own code and you take your friend's code WITHOUT permission.
+1. You remove the copyright and license file from a project and use the library.
+1. You login to a server without permission and copy the code you find that may or may not have licenses or headers.
+
+_For more information about best practices in using Open Source code see Google's very nice guide and explination here <https://opensource.google.com/docs/thirdparty/>._
+
+## Requirements
+This guide makes the following assumptions:
+* You have an interest in learning programming, but don't know where to get started, or have already started programming and are looking for additional material to bolster your mad skillz.
+* You may need to have administrator access to your computer to install the setup portions of a tutorial, but not for the coding parts.
+
+If you are using a computer in the ECE labs, you can talk to Bill or Jim to get account access so that you can complete this guide.
+
+## Font Guide
+
+### Code
+All code will use `this font`. You should be very careful about the white space symbols like the space, tabs, and carriage returns. Also look out for the semi-colons, periods, and other small symbols. You should copy the information with this font exactly for it to work on your machine. 
+
+Larger portions of text may be preceded by `Start Code` and end with `End Code`. You only need to copy the text between `Start Code` and `End Code` delimiters. AGAIN DO NOT COPY THE WORDS `START BLOCK` AND `END BLOCK`. 
+
+### Notes
+Text with _this font_ are notes that provide asides, history, or add additional context to the information in the tutorial. It is not required that you read this to complete the tutorial, but you may find it useful or interesting. 
+
+[[Previous Page]] | [[Next Page|T1-00]]
