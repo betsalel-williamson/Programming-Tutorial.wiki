@@ -33,7 +33,7 @@ When ever you start using other people's code you need to be very careful to fol
 Places where you need to look at the license information before copying:
 1. Everywhere.
 
-If there is no copyright then you must ask for permission before using the code. Email the author and tell them what you intend to do with it. They may be nice and give you free access to use the code for any non-commercial (i.e. you won't make money off of it).
+If there is no copyright then you must ask for permission before using the code. Email the author and tell them what you intend to do with it. They may be nice and give you free access to use the code for any non-commercial purposes (i.e. you won't make money off of it).
 
 Common places which are acceptable to copy from:
 1. Stack Exchange or other code forums where people are providing help with expressed intent to help people understand how the basic mechanics of the code works.
