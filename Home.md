@@ -22,6 +22,13 @@ Lastly, I would like to thank my father Tsuri and my dear friend Jordan H. for t
 1. Keeping things simple is harder than it looks, and 
 1. If you only use a hammer everything looks like a nail
 
+## Requirements
+This guide makes the following assumptions:
+* You have an interest in learning programming, but don't know where to get started, or have already started programming and are looking for additional material to bolster your mad skillz.
+* You may need to have administrator access to your computer to install the setup portions of a tutorial, but not for the coding parts.
+
+If you are using a computer in the ECE labs, you can talk to Bill or Jim to get account access so that you can complete this guide.
+
 ## Licenses and Using Other People's Code
 
 Before we get started, we need to touch on a very human aspect of code. In a robot world, we wouldn't need to worry about where you get your 1's and 0's from. 
@@ -48,13 +55,6 @@ Places where is it not acceptable to copy from:
 1. You login to a server without permission and copy the code you find that may or may not have licenses or headers.
 
 _For more information about best practices in using Open Source code see Google's very nice guide and explination here <https://opensource.google.com/docs/thirdparty/>._
-
-## Requirements
-This guide makes the following assumptions:
-* You have an interest in learning programming, but don't know where to get started, or have already started programming and are looking for additional material to bolster your mad skillz.
-* You may need to have administrator access to your computer to install the setup portions of a tutorial, but not for the coding parts.
-
-If you are using a computer in the ECE labs, you can talk to Bill or Jim to get account access so that you can complete this guide.
 
 ## Font Guide
 
