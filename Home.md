@@ -27,7 +27,7 @@ This guide makes the following assumptions:
 * You have an interest in learning programming, but don't know where to get started, or have already started programming and are looking for additional material to bolster your mad skillz.
 * You may need to have administrator access to your computer to install the setup portions of a tutorial, but not for the coding parts.
 
-If you are using a computer in the ECE labs, you can talk to Bill or Jim to get account access so that you can complete this guide.
+If you are using a computer in the Pitt ECE labs, you can talk to Bill or Jim to get account access so that you can complete this guide.
 
 ## Licenses and Using Other People's Code
 
