@@ -44,7 +44,7 @@ Common places which are acceptable to copy from:
 Places where is it not acceptable to copy from:
 1. Using code that was given for instruction purposes only and making a profit off of it (commercial purporses).
 1. When you are told to have your own code and you take your friend's code WITHOUT permission.
-1. You remove the copyright and license file from a project and use the library.
+1. You remove the copyright and license file from the file header.
 1. You login to a server without permission and copy the code you find that may or may not have licenses or headers.
 
 _For more information about best practices in using Open Source code see Google's very nice guide and explination here <https://opensource.google.com/docs/thirdparty/>._
