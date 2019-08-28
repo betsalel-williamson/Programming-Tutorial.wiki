@@ -11,17 +11,6 @@ The tutorials which are already or to be included in this guide are as follows:
 1. Compiling Open Source Projects - How to use open source software libraries
 1. Real-time Operating Systems, and Small Computers - How to program for Arduino, Raspberry Pi, and other embedded systems -->
 
-## Thank You's
-
-Thank you Bill McGahey and Jim Lyle for your support and guidance during the creation of this tutorial and for running SERC to help the folks walking through their door! From soldering to working with institutions and different personalities their guidance has been invaluable.
-
-Thank you to the student section of IEEE for helping me find students to run through this material before general release. 
-
-Lastly, I would like to thank my father Tsuri and my dear friend Jordan H. for teaching me that:
-1. Code isn't always about the 1's and 0's, 
-1. Keeping things simple is harder than it looks, and 
-1. If you only use a hammer everything looks like a nail
-
 ## Requirements
 This guide makes the following assumptions:
 * You have an interest in learning programming, but don't know where to get started, or have already started programming and are looking for additional material to bolster your mad skillz.
@@ -65,5 +54,16 @@ Larger portions of text may be preceded by `Start Code` and end with `End Code`.
 
 ### Notes
 Text with _this font_ are notes that provide asides, history, or add additional context to the information in the tutorial. It is not required that you read this to complete the tutorial, but you may find it useful or interesting. 
+
+## Thank You's
+
+Thank you Bill McGahey and Jim Lyle for your support and guidance during the creation of this tutorial and for running SERC to help the folks walking through their door! From soldering to working with institutions and different personalities their guidance has been invaluable.
+
+Thank you to the student section of IEEE for helping me find students to run through this material before general release. 
+
+Lastly, I would like to thank my father Tsuri and my dear friend Jordan H. for teaching me that:
+1. Code isn't always about the 1's and 0's, 
+1. Keeping things simple is harder than it looks, and 
+1. If you only use a hammer everything looks like a nail
 
 [[Previous Page]] | [[Next Page|T1-00]]
