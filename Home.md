@@ -53,7 +53,7 @@ All code will use `this font`. You should be very careful about the white space 
 Larger portions of text may be preceded by `Start Code` and end with `End Code`. You only need to copy the text between `Start Code` and `End Code` delimiters. AGAIN DO NOT COPY THE WORDS `START BLOCK` AND `END BLOCK`. 
 
 ### Notes
-Text with _this font_ are notes that provide asides, history, or add additional context to the information in the tutorial. It is not required that you read this to complete the tutorial, but you may find it useful or interesting. 
+Text with _this font_ are notes that provide asides, history, or add additional context to the information in the tutorial. It is not required that you read the notes to complete the tutorial, but you may find it useful or interesting. 
 
 ## Thank You's
 
