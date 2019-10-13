@@ -24,7 +24,7 @@ Before we get started, we need to touch on a very human aspect of code. In a rob
 
 We don't live in that world.
 
-When ever you start using other people's code you need to be very careful to follow the license or instructions that other people post in their code. If you're not sure and you see a code without any information in the project or in the header of the file __DO NOT USE THAT PIECE OF CODE__. Regardless of where you fall on the line of personal conscience it is your professional responsibility to respect the wishes of your fellow coders.
+Whenever you start using other people's code you need to be very careful to follow the license or instructions that other people post in their code. If you're not sure and you see a code without any information in the project or in the header of the file __DO NOT USE THAT PIECE OF CODE__. Regardless of where you fall on the line of personal conscience it is your professional responsibility to respect the wishes of your fellow coders.
 
 Places where you need to look at the license information before copying:
 1. Everywhere.
