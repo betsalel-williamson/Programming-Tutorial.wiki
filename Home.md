@@ -50,8 +50,6 @@ _For more information about best practices in using Open Source code see Google'
 ### Code
 All code will use `this font`. You should be very careful about the white space symbols like the space, tabs, and new-line characters or carriage returns. Also look out for the semi-colons, periods, and other small symbols. You should copy the information with this font exactly for it to work on your machine. 
 
-Larger portions of text may be preceded by `Start Code` and end with `End Code`. You only need to copy the text between `Start Code` and `End Code` delimiters. AGAIN DO NOT COPY THE WORDS `START BLOCK` AND `END BLOCK`. 
-
 ### Notes
 Text with _this font_ are notes that provide asides, history, or add additional context to the information in the tutorial. It is not required that you read the notes to complete the tutorial, but you may find it useful or interesting. 
 
