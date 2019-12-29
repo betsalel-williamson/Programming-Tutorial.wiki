@@ -11,7 +11,7 @@ The tutorials which are already or to be included in this guide are as follows:
 1. Compiling Open Source Projects - How to use open source software libraries
 1. Real-time Operating Systems, and Small Computers - How to program for Arduino, Raspberry Pi, and other embedded systems -->
 
-The author disclaims copyright to this source code.  In place of a legal notice, here is a blessing:
+The author disclaims copyright to this source code and tutorial.  In place of a legal notice, here is a blessing:
  *    May you do good and not evil.
  *    May you find forgiveness for yourself and forgive others.
  *    May you share freely, never taking more than you give.
