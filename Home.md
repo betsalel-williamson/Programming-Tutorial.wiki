@@ -27,7 +27,7 @@ If you are using a computer in the Pitt ECE labs, you can talk to Bill or Jim to
 
 Before we get started, we need to touch on a very human aspect of code.  Your computer doesn't care where you get your 1's and 0's from.  But you're not a computer. 
 
-Whenever you start using other people's code you need to be very careful to follow the license or instructions that other people post in their code. If you're not sure and you see a file without any information in the header of the file __DO NOT USE THAT PIECE OF CODE__. Regardless of where you fall on the line of personal conscience it is your professional responsibility to respect the wishes of your fellow coders.
+Whenever you start using other people's code you need to be very careful to follow the license or instructions that other people post in their code. If you come across a file without any information in the header of the file, __DO NOT USE THAT PIECE OF CODE__. Regardless of where you fall on the line of personal conscience it is a professional responsibility to respect the wishes and creativity of fellow coders.
 
 Places where you need to look at the license information before copying:
 1. Everywhere.
