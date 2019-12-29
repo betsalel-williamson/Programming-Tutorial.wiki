@@ -25,9 +25,9 @@ If you are using a computer in the Pitt ECE labs, you can talk to Bill or Jim to
 
 ## Licenses and Using Other People's Code
 
-Before we get started, we need to touch on a very human aspect of code.  Your computer doesn't care where you get your 1's and 0's from.  But you're not a computer. 
+Before we get started, we need to touch on a very human aspect of code.  Your computer doesn't care where you get your 1's and 0's from.  But you're not a computer.  The following information has the US perspective.  Other cultures and international laws may differ from the US.  Nonetheless, the following advice is a good general rule to follow.
 
-Whenever you start using other people's code you need to be very careful to follow the license or instructions that other people post in their code. If you come across a file without any information in the header of the file, __DO NOT USE THAT PIECE OF CODE__. Regardless of where you fall on the line of personal conscience it is a professional responsibility to respect the wishes and creativity of fellow coders.
+Whenever you start using other people's code you need to follow the license or instructions that other people post in their code. If you come across a file without any information in the header of the file, __DO NOT USE THAT PIECE OF CODE__. Regardless of where you fall on the line of personal conscience it is a professional responsibility to respect the wishes and creativity of fellow coders.
 
 Places where you need to look at the license information before copying:
 1. Everywhere.
@@ -35,10 +35,12 @@ Places where you need to look at the license information before copying:
 If there is no copyright then you must ask for permission before using the code. Email the author and tell them what you intend to do with it. They may be nice and give you free access to use the code for any non-commercial purposes (i.e. you won't make money off of it).
 
 Common places which are acceptable to copy from:
-1. Stack Exchange or other code forums where people are providing help with expressed intent to help people understand how the basic mechanics of the code works.
-1. Example websites like W3Schools.
-1. When the author says clearly that this code is Open Source and you have in writing something to the effect that they are ok with you using for any purpose.
+1. When the author says clearly that this code is Open Source, waives copyright, or you have in writing something to the effect that the author(s) are OK with you using the code for your intended purpose.
 1. Places where copyright exemption clauses are in effect (like a classroom for instruction purposes only).
+1. Stack Exchange or other code forums where people are providing help with expressed intent to help people understand how the basic mechanics of the code works. See [stackoverflow.com/legal](https://stackoverflow.com/legal/terms-of-service#licensing) for more information.
+
+Places where it may be acceptable to copy from:
+1. See [w3schools](https://www.w3schools.com/about/about_copyright.asp) for what they term as OK to copy.
 
 Places where is it not acceptable to copy from:
 1. Using code that was given for instruction purposes only and making a profit off of it (commercial purporses).
@@ -47,6 +49,8 @@ Places where is it not acceptable to copy from:
 1. You login to a server without permission and copy the code you find that may or may not have licenses or headers.
 
 _For more information about best practices in using Open Source code see Google's very nice guide and explination here <https://opensource.google.com/docs/thirdparty/>._
+
+_For more information about US Copyright see <https://www.copyright.gov/circs/circ01.pdf>._
 
 ## Font Guide
 
