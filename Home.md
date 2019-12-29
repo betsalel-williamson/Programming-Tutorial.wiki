@@ -25,7 +25,9 @@ If you are using a computer in the Pitt ECE labs, you can talk to Bill or Jim to
 
 ## Licenses and Using Other People's Code
 
-Before we get started, we need to touch on a very human aspect of code.  Your computer doesn't care where you get your 1's and 0's from.  But you're not a computer.  The following information has the US perspective.  Other cultures and international laws may differ from the US.  Nonetheless, the following advice is a good general rule to follow.
+Before we get started, we need to touch on a very human aspect of code.  The author is not a lawyer and the following information should be taken as general information and is not legal advice.  If you feel that anything is incorrect please contact the author.
+
+Your computer doesn't care where you get your 1's and 0's from.  But you're not a computer.  The following information has the US perspective.  Other cultures and international laws may differ from the US.  Nonetheless, the following advice is a good general rule to follow.
 
 Whenever you start using other people's code you need to follow the license or instructions that other people post in their code. If you come across a file without any information in the header of the file, __DO NOT USE THAT PIECE OF CODE__. Regardless of where you fall on the line of personal conscience it is a professional responsibility to respect the wishes and creativity of fellow coders.
 
@@ -40,15 +42,15 @@ Common places which are acceptable to copy from:
 1. Stack Exchange or other code forums where people are providing help with expressed intent to help people understand how the basic mechanics of the code works. See [stackoverflow.com/legal](https://stackoverflow.com/legal/terms-of-service#licensing) for more information.
 
 Places where it may be acceptable to copy from:
-1. See [w3schools](https://www.w3schools.com/about/about_copyright.asp) for what they term as OK to copy.
+1. See [w3schools](https://www.w3schools.com/about/about_copyright.asp) for what they term as OK to copy.  Note that US Copyright deems "short phrases" as something that cannot be copyrighted.
 
 Places where is it not acceptable to copy from:
-1. Using code that was given for instruction purposes only and making a profit off of it (commercial purporses).
+1. Using code that was given for instruction purposes only and making a profit off of it (commercial purposes).
 1. When you are told to have your own code and you take your friend's code WITHOUT permission.
 1. You remove the copyright and license file from the file header.
 1. You login to a server without permission and copy the code you find that may or may not have licenses or headers.
 
-_For more information about best practices in using Open Source code see Google's very nice guide and explination here <https://opensource.google.com/docs/thirdparty/>._
+_For more information about best practices in using Open Source code see Google's very nice guide and explanation here <https://opensource.google.com/docs/thirdparty/>._
 
 _For more information about US Copyright see <https://www.copyright.gov/circs/circ01.pdf>._
 
