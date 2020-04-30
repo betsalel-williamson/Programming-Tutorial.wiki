@@ -34,13 +34,11 @@ Whenever you start using other people's code you need to follow the license or i
 Places where you need to look at the license information before copying:
 1. Everywhere.
 
-From Copyright.Gov 
+### From Copyright.Gov 
 
-Copyright Registration of
-Computer Programs
-Circular 61
-Revised 10/2019
-https://www.copyright.gov/circs/circ61.pdf
+Copyright Registration of Computer Programs Circular 61 Revised 10/2019:
+
+  https://www.copyright.gov/circs/circ61.pdf
 
   The copyright law does not protect the functional aspects 
   of a computer program, such as the program’s algorithms, 
