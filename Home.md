@@ -36,9 +36,7 @@ Places where you need to look at the license information before copying:
 
 ### From Copyright.Gov 
 
-Copyright Registration of Computer Programs Circular 61 Revised 10/2019:
-
-  https://www.copyright.gov/circs/circ61.pdf
+[Copyright Registration of Computer Programs Circular 61 Revised 10/2019](https://www.copyright.gov/circs/circ61.pdf):
 
 ```
 The copyright law does not protect the functional aspects 
