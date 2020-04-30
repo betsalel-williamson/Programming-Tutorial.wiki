@@ -40,11 +40,11 @@ Copyright Registration of Computer Programs Circular 61 Revised 10/2019:
 
   https://www.copyright.gov/circs/circ61.pdf
 
-'''
+```
 The copyright law does not protect the functional aspects 
 of a computer program, such as the program’s algorithms, 
 formatting, functions, logic, or system design.
-'''
+```
 
 If there is no copyright then you must ask for permission before using the code. Email the author and tell them what you intend to do with it. They may be nice and give you free access to use the code for any non-commercial purposes (i.e. you won't make money off of it).
 
