@@ -1,7 +1,7 @@
-Welcome to the C Programming Tutorial wiki!
+Welcome to the Programming Tutorial wiki!
 
 # Introduction
-This course focuses on the fundamentals of programming through progressively more complicated tutorials. After completing this course, you should have the knowledge to start programming robust programs in C and run these simple programs on embedded devices such as the Arduino.
+This course focuses on the fundamentals of programming through progressively more complicated tutorials. After completing this course, you should have the knowledge to start creating simple programs.
 
 The tutorials which are already or to be included in this guide are as follows:
 1. [["Hello World!" - Introduction to Programming|T1-00]]
