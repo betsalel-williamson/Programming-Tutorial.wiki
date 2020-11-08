@@ -45,7 +45,7 @@ of a computer program, such as the program’s algorithms,
 formatting, functions, logic, or system design.
 ```
 
-If there is no copyright then you must ask for permission before using the code. Email the author and tell them what you intend to do with it. They may be nice and give you free access to use the code for any non-commercial purposes (i.e. you won't make money off of it).
+If there is no copyright, then you must ask for permission before using the code. Contact the author and tell them what you intend to do with it. They may be nice and give you free access to use the code for any non-commercial purposes (i.e. you won't make money off of it).
 
 Common places which are acceptable to copy from:
 1. When the author says clearly that this code is Open Source, waives copyright, or you have in writing something to the effect that the author(s) are OK with you using the code for your intended purpose.
@@ -53,7 +53,7 @@ Common places which are acceptable to copy from:
 1. Stack Exchange or other code forums where people are providing help with expressed intent to help people understand how the basic mechanics of the code works. See [stackoverflow.com/legal](https://stackoverflow.com/legal/terms-of-service#licensing) for more information.
 
 Places where it may be acceptable to copy from:
-1. See [w3schools](https://www.w3schools.com/about/about_copyright.asp) for what they term as OK to copy.  Note that US Copyright deems "short phrases" as something that cannot be copyrighted.
+1. See [w3schools](https://www.w3schools.com/about/about_copyright.asp) for what they term as OK to copy.  Note that US Copyright states "short phrases" cannot be copyrighted.
 
 Places where is it not acceptable to copy from:
 1. Using code that was given for instruction purposes only and making a profit off of it (commercial purposes).
@@ -65,13 +65,18 @@ _For more information about best practices in using Open Source code see Google'
 
 _For more information about US Copyright see <https://www.copyright.gov/circs/circ01.pdf>._
 
-## Font Guide
+## Style Guide
 
 ### Code
-All code will use `this font`. You should be very careful about the white space symbols like the space, tabs, and new-line characters or carriage returns. Also look out for the semi-colons, periods, and other small symbols. You should copy the information with this font exactly for it to work on your machine. 
+All code will use `this font`. You should be very careful about the white space symbols like the space, tabs, and new-line characters or carriage returns. Also look out for the semi-colons, periods, and other small symbols. You should copy the information with `this font` exactly for it to work on your machine. 
 
 ### Notes
-Text with _this font_ are notes that provide asides, history, or add additional context to the information in the tutorial. It is not required that you read the notes to complete the tutorial, but you may find it useful or interesting. 
+Text with _this font_ are notes that provide asides, history, or add additional context to the information in the tutorial. It is not required that you read the notes to complete the tutorial, but the author hopes that you may find it useful or interesting. 
+
+### Distracting Language
+Certain parts of the English language should be on their way out as society progresses to become more inclusive.  Becoming a good programmer does not depend on your race, ethnicity, gender, or sexual orientation.  
+
+To promote ease of reading, the author avoids using gendered nouns and pronouns or expressions that are rooted in racism.  When writing in the third person, the author will refer to _the programmer_ or use _they_ when grammatically appropriate in place of gendered pronouns.  
 
 ## Thank You's
 
