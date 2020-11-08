@@ -11,10 +11,11 @@ The tutorials which are already or to be included in this guide are as follows:
 1. Compiling Open Source Projects - How to use open source software libraries
 1. Real-time Operating Systems, and Small Computers - How to program for Arduino, Raspberry Pi, and other embedded systems -->
 
-The author disclaims copyright to this source code and tutorial.  In place of a legal notice, here is a blessing:
- *    May you do good and not evil.
- *    May you find forgiveness for yourself and forgive others.
- *    May you share freely, never taking more than you give.
+The author disclaims copyright to this source code and the tutorial may be freely shared with the [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).  To share, please include the following in any slides or documents: 
+
+```
+The tutorial is reproduced or modified from work created and shared by Betsalel (Saul) Williamson <saul.williamson@ieee.org> and used according to terms described in the Creative Commons 4.0 Attribution License.
+```
 
 ## Requirements
 This guide makes the following assumptions:
