@@ -1,4 +1,3 @@
-
 Welcome to the Programming Tutorial wiki!
 
 # Introduction
